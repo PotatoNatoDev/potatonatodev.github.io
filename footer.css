@@ -1,6 +1,11 @@
+/* Font Awesome (free) for the footer icons: GitHub, LinkedIn, envelope, itch.io */
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css");
+
 footer { display: flex; justify-content: center; flex-wrap: wrap; gap: .75rem;
-         margin: 0 6vw; padding: 1.5rem 0 2rem; border-top: 1px solid rgba(255,255,255,.12); }
-footer a { color: #fff; text-decoration: none; font-size: .9rem; padding: .4rem 1rem;
-           border: 1px solid rgba(255,255,255,.2); border-radius: 999px; opacity: .75;
-           transition: opacity .2s, background .2s; }
-footer a:hover { opacity: 1; background: rgba(255,255,255,.1); }
+         margin: 0 6vw; padding: 1.5rem 0 2rem; border-top: 1px solid var(--border); }
+footer a { display: grid; place-items: center; width: 2.75rem; height: 2.75rem;
+           color: var(--muted); text-decoration: none; font-size: 1.3rem;
+           border: 1px solid var(--border); border-radius: 50%;
+           transition: color .2s, background .2s, border-color .2s, transform .2s; }
+footer a:hover { color: var(--accent); background: var(--accent-soft); border-color: var(--border-hi);
+                 transform: translateY(-2px); }

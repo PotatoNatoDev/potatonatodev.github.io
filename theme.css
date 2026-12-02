@@ -1,0 +1,48 @@
+/* Shared colour palette and base styles for every page.
+   Change the colours here and the whole site follows. */
+
+:root {
+  /* The three pastels */
+  --green:       #94E781FF;
+  --blue:        #8D9EE7FF;
+  --red:         #E7525AFF;
+
+  /* Dark slate base so the pastels stand out */
+  --bg:          #12151b;   /* page background */
+  --bg-glow:     #1c2535;   /* soft blue glow behind hero / top of pages */
+  --surface:     #181c24;   /* cards */
+  --surface-2:   #20262f;   /* hover state for cards and buttons */
+  --border:      rgba(180, 200, 230, .14);
+  --border-hi:   rgba(167, 199, 242, .45);   /* blue-tinted border on hover */
+  --text:        #e8ecf2;
+  --muted:       #9aa3b2;
+
+  /* Roles: green = links and buttons, blue = headings, red = highlights */
+  --accent:      var(--green);
+  --accent-soft: rgba(168, 230, 184, .12);
+
+  --heading-font: "Helvetica", system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: var(--bg) radial-gradient(ellipse 80% 50% at 50% -10%, var(--bg-glow), transparent) no-repeat;
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+}
+
+h1, h2, h3 { font-family: var(--heading-font); font-weight: 700; letter-spacing: -.01em; }
+
+::selection { background: var(--red); color: var(--bg); }
+
+a { color: var(--accent); }
+
+/* Colour roles for the other two pastels.
+   The extra "html"/"body" in these selectors makes them win over
+   style.css and index.html, which load after this file. */
+html article h2           { color: var(--blue); }
+body article li::marker   { color: var(--blue); }
+html h1::after            { background: var(--red); }        /* underline on inner-page titles */
+html h1 span              { color: var(--red); }             /* "Rayman" on the home page */
+html main a               { text-decoration-color: rgba(168, 230, 184, .4); }
