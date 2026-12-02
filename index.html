@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="theme.css">
-<link rel="stylesheet" href="footer.css">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/footer.css">
 <title>Home</title>
 <style>
   /* Wide screens: cube on the left, name + buttons on the right */
@@ -46,7 +46,7 @@
       <a href="about.html">About</a>
       <a href="projects.html">Projects</a>
       <a href="experience.html">Experience</a>
-      <a href="NXR_Resume (3).pdf">Resume</a>
+      <a href="misc/NXR_Resume (3).pdf">Resume</a>
     </nav>
   </header>
 </div>
@@ -88,7 +88,7 @@ scene.add(rim);
 const model = new THREE.Group();
 scene.add(model);
  
-new GLTFLoader().load('model.glb', (gltf) => {
+new GLTFLoader().load('misc/model.glb', (gltf) => {
   const obj = gltf.scene;
   const box = new THREE.Box3().setFromObject(obj);
   const size = box.getSize(new THREE.Vector3());
