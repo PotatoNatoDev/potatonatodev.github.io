@@ -10,7 +10,7 @@ nav a { color: var(--muted); text-decoration: none; padding: .35rem .85rem; bord
 nav a:hover { color: var(--text); background: var(--surface-2); }
 nav a[aria-current="page"] { color: var(--accent); background: var(--accent-soft); }
 
-main { width: 100%; max-width: 90rem; box-sizing: border-box; padding: 2.5rem 6vw; flex: 1; }   /* 90rem = 1440px */
+main { width: 100%; box-sizing: border-box; padding: 2.5rem 6vw; flex: 1; }   /* full width, same 6vw gutters as nav and footer */
 main a { color: var(--accent); text-decoration-color: rgba(94, 212, 146, .4); text-underline-offset: 3px; }
 main a:hover { text-decoration-color: var(--accent); }
 main p, main li { color: var(--text); }
@@ -25,8 +25,8 @@ article { display: flex; gap: 2rem; align-items: flex-start; margin-bottom: 2rem
           transition: border-color .2s; }
 article:hover { border-color: var(--border-hi); }
 article .text { flex: 1; min-width: 0; }
-article img { width: 32%; max-width: 30rem; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; flex-shrink: 0; }
-article iframe { width: 32%; max-width: 30rem; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; flex-shrink: 0; }
+article img { width: 32%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; flex-shrink: 0; }
+article iframe { width: 32%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; flex-shrink: 0; }
 article h2 { margin: 0; }
 article li::marker { color: var(--accent); }
 .meta { margin: .25rem 0 1rem; color: var(--muted); font-size: .95rem; }
