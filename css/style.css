@@ -9,6 +9,9 @@ nav a { color: var(--muted); text-decoration: none; padding: .35rem .85rem; bord
         transition: color .2s, background .2s; }
 nav a:hover { color: var(--text); background: var(--surface-2); }
 nav a[aria-current="page"] { color: var(--accent); background: var(--accent-soft); }
+nav { align-items: center; }
+nav a.home { display: flex; padding: .2rem .4rem; }
+nav a.home img { height: 2rem; width: auto; display: block; }
 
 main { width: 100%; box-sizing: border-box; padding: 2.5rem 6vw; flex: 1; }   /* full width, same 6vw gutters as nav and footer */
 main a { color: var(--accent); text-decoration-color: rgba(94, 212, 146, .4); text-underline-offset: 3px; }
