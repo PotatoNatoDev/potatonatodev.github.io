@@ -35,3 +35,18 @@ article li::marker { color: var(--accent); }
   article { flex-direction: column; padding: 1.25rem; }
   article img, article iframe { width: 100%; max-width: none; }
 }
+
+/* Card titles link to the project's own page */
+article h2 a { color: inherit; text-decoration: none; }
+article h2 a:hover { text-decoration: underline; }
+
+/* Individual project pages (projects/*.html) */
+.project-page { max-width: 60rem; margin: 0 auto; }
+.project-page .back { margin: 0 0 1rem; }
+.project-page .back a { text-decoration: none; }
+.project-page .hero { display: block; width: 100%; border: 0; border-radius: 14px; margin-bottom: 1.5rem; }
+.project-page img.hero { max-height: 70vh; object-fit: cover; }
+.project-page iframe.hero { aspect-ratio: 16 / 9; }
+.project-page li::marker { color: var(--blue); }
+.project-page img:not(.hero) { max-width: 100%; border-radius: 10px; }
+.project-page h2 { color: var(--blue); }
